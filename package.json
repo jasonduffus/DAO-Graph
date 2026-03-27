@@ -9,7 +9,7 @@
     "deploy:mainnet-remote": "CONFIG=$npm_config_config GRAPH=mainnet-remote ./deploy.sh"
   },
   "devDependencies": {
-    "@graphprotocol/graph-cli": "^0.21.1",
+    "@graphprotocol/graph-cli": "^0.21.3",
     "@graphprotocol/graph-ts": "^0.20.1",
     "mustache": "^4.2.0"
   }
